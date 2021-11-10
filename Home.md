@@ -1,5 +1,7 @@
 Welcome to the cuddlefish wiki!
 
+As much as possible we try to 1-index line number in the backend and hasura. VSCode OTOH uses 0-indexed line numbers.
+
 ## TODO:
 
 - VSCode extension
@@ -61,3 +63,28 @@ Welcome to the cuddlefish wiki!
 - [ ] set up log alerting
 - [ ] set up test suite (jest?)
   - [ ] test github functions
+
+## Dev port mapping
+
+- 3000: CRA web frontend (legacy?)
+- 3001: rust api
+- 3002: next.js
+- 5432: postgres
+- 8080: hasura
+- 9695: hasura console
+
+## Backend engineering choices
+
+### Rust
+
+- Pro: performant
+- Pro: sane, strong type system
+- Con: graphql_client is not well supported, not always type safe (https://github.com/graphql-rust/graphql-client/issues/357, https://github.com/graphql-rust/graphql-client/issues/265, https://github.com/graphql-rust/graphql-client/issues/218, https://github.com/graphql-rust/graphql-client/issues/97)
+- Con: no GC is a little annoying sometimes
+
+### Typescript
+
+- Pro: type system is impressively strong, yet flexible
+- Pro: good library ecosystem
+- Con: errors in `Promise`s can be silently lost
+- Con: graphql type codegen is shockingly still not that great. Apollo's codegen doesn't seem to be very well supported these days. graphql-code-generator is not perfect either (https://github.com/dotansimha/graphql-code-generator/issues/6916).
