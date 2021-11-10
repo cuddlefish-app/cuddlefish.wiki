@@ -4,12 +4,14 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 
 ## TODO
 
+- [ ] switch to mailgun
+
 - VSCode extension
 
-  - [ ] clean up README
-  - [ ] set up an icon
-  - [ ] disallow commenting on empty lines
   - [ ] how to set hasura endpoint via env var for development mode?
+  - [ ] disallow commenting on empty lines
+  - [x] clean up README
+  - [ ] set up an icon
   - [ ] send feedback (make clicking the toolbar button do send feedback?)
   - [ ] speed up comment creation (seems like we are hitting github's auth endpoint every time?)
   - [ ] Link in email that opens up straight to extension on the right file/line!
@@ -59,7 +61,6 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 - [ ] Migrate away from rust api
   - [ ] migrate hasura_auth_webhook to next.js
   - [ ] migrate startthread to next.js
-- [ ] switch to mailgun
 - [ ] set up log alerting
 - [ ] set up test suite (jest?)
   - [ ] test github functions
