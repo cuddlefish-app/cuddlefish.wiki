@@ -2,7 +2,7 @@ Welcome to the cuddlefish wiki!
 
 As much as possible we try to 1-index line number in the backend and hasura. VSCode OTOH uses 0-indexed line numbers.
 
-## TODO:
+## TODO
 
 - VSCode extension
 
