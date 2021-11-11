@@ -4,8 +4,6 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 
 ## TODO
 
-- [ ] switch to mailgun
-
 - VSCode extension
 
   - [x] how to set hasura endpoint via env var for development mode?
@@ -77,6 +75,15 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 - 5432: postgres
 - 8080: hasura
 - 9695: hasura console
+
+## Email service choices
+
+- SendGrid: Pros: can set Message-Id, In-Reply-To, References headers. Cons: shitty SDKs, seems to be insecure
+- AWS SES: Pros: cheap, secure. Cons: can't set Message-Id (but can retrieve it), have to get out of sandbox
+  - https://forums.aws.amazon.com/message.jspa?messageID=262855
+- Mailgun: Pros: developer friendly, secure. Cons: expensive, can't set Message-Id
+  - https://help.mailgun.com/hc/en-us/articles/360012289953-How-to-Find-a-Message-ID
+- Postmark: Pros: looks easy to use. Cons: expensive, doesn't look developer friendly, how do I set Message-Id?
 
 ## Backend engineering choices
 
