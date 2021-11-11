@@ -7,6 +7,7 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 - VSCode extension
 
   - [ ] fix "no threads on lines" bug
+  - [ ] fix dev mode commands showing up in prod
   - [x] how to set hasura endpoint via env var for development mode?
   - [x] disallow commenting on empty lines
   - [x] clean up README
