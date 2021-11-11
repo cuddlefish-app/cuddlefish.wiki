@@ -6,14 +6,16 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 
 - VSCode extension
 
-  - [ ] fix "no threads on lines" bug
+  - [ ] fix "Error: not enough input"
+  - [x] fix "no threads on lines" bug
   - [ ] fix dev mode commands showing up in prod
+  - [ ] send feedback (make clicking the toolbar button do send feedback?)
+  - [ ] implement some mechanism to check the validity of session tokens in the extension and replace them as necessary
   - [x] how to set hasura endpoint via env var for development mode?
   - [x] disallow commenting on empty lines
   - [x] clean up README
   - [x] speed up comment creation (seems like we are hitting github's auth endpoint every time?)
   - [ ] set up an icon
-  - [ ] send feedback (make clicking the toolbar button do send feedback?)
   - [ ] private repo -> interest form
   - [ ] open line in github
   - [ ] email link -> open vscode -> show readonly file with comment thread
