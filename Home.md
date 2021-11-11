@@ -34,6 +34,7 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 - API
 
   - [ ] figure out how to set up next.js logging
+    - https://stackoverflow.com/questions/62698092/how-to-log-all-routes-in-nextjs
   - [x] check that insert_comments_webhook is receiving requests from hasura with `API_SECRET`
     - [x] all the env vars should be in place. just need to tell hasura to send that header
 
@@ -49,7 +50,7 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 
 - Sending email
 
-  - [ ] reinstate sendgrid dns settings
+  - [x] reinstate sendgrid dns settings
   - [ ] include code snippet syntax highlighting? (shiki? how is the line highlighting with hover accomplished here: https://fatihkalifa.com/typescript-twoslash)
   - [ ] markdown syntax highlighting? (see https://github.com/antfu/markdown-it-shiki)
   - [ ] lowprio: auto link @-links
@@ -58,7 +59,7 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 
   - [ ] lookup email address in hasura before github
 
-- [ ] disallow empty comments in startthread
+- [x] disallow empty comments in startthread
 - [ ] email notifications for new user signups
 - [ ] write an AddComment mutation, disallow empty comments
 - [ ] Comment reactions
