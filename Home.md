@@ -79,7 +79,8 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 - 3002: next.js
 - 5432: postgres
 - 8080: hasura
-- 9695: hasura console
+- 9695: dev hasura console 
+- 11111: prod hasura console
 
 ## Email service choices
 
