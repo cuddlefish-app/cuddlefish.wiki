@@ -8,16 +8,19 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 
 - VSCode extension
 
-  - [ ] how to set hasura endpoint via env var for development mode?
-  - [ ] disallow commenting on empty lines
+  - [x] how to set hasura endpoint via env var for development mode?
+  - [x] disallow commenting on empty lines
   - [x] clean up README
+  - [ ] speed up comment creation (seems like we are hitting github's auth endpoint every time?)
   - [ ] set up an icon
   - [ ] send feedback (make clicking the toolbar button do send feedback?)
-  - [ ] speed up comment creation (seems like we are hitting github's auth endpoint every time?)
-  - [ ] Link in email that opens up straight to extension on the right file/line!
+  - [ ] private repo -> interest form
+  - [ ] open line in github
+  - [ ] email link -> open vscode -> show readonly file with comment thread
   - [ ] disallow commenting on lines from commits that are not pushed yet. See https://stackoverflow.com/questions/2016901/viewing-unpushed-git-commits.
   - [ ] subscribe for updates
   - [ ] Use the reply `label` attribute to show "code author", "code committer", etc.
+  - [ ] lowprio: what's up with that collapse button?
   - set up "bundling"
     - https://code.visualstudio.com/api/working-with-extensions/bundling-extension
     - esbuild bundling docs don't work: https://github.com/microsoft/vscode/issues/136831
@@ -49,6 +52,7 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 
   - [ ] include code snippet syntax highlighting? (shiki? how is the line highlighting with hover accomplished here: https://fatihkalifa.com/typescript-twoslash)
   - [ ] markdown syntax highlighting? (see https://github.com/antfu/markdown-it-shiki)
+  - [ ] lowprio: auto link @-links
 
 - Receive email
 
