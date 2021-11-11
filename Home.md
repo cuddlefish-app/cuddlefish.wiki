@@ -79,10 +79,11 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 ## Email service choices
 
 - SendGrid: Pros: can set Message-Id, In-Reply-To, References headers. Cons: shitty SDKs, seems to be insecure
-- AWS SES: Pros: cheap, secure. Cons: can't set Message-Id (but can retrieve it), have to get out of sandbox
-  - https://forums.aws.amazon.com/message.jspa?messageID=262855
+- AWS SES: Pros: cheap, secure. Cons: can't set Message-Id (but can retrieve it), hard/impossible to set In-Reply-To, have to get out of sandbox
+  - message-id: https://forums.aws.amazon.com/message.jspa?messageID=262855
+  - in-reply-to: https://stackoverflow.com/questions/61241772/is-it-possible-to-set-the-in-reply-to-header-on-outgoing-emails-with-aws-ses-b
 - Mailgun: Pros: developer friendly, secure. Cons: expensive, can't set Message-Id
-  - https://help.mailgun.com/hc/en-us/articles/360012289953-How-to-Find-a-Message-ID
+  - message-id: https://help.mailgun.com/hc/en-us/articles/360012289953-How-to-Find-a-Message-ID
 - Postmark: Pros: looks easy to use. Cons: expensive, doesn't look developer friendly, how do I set Message-Id?
 
 ## Backend engineering choices
