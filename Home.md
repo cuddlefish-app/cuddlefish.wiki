@@ -6,7 +6,6 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 
 - VSCode extension
 
-  - [ ] fix "Error: not enough input"
   - [x] fix "no threads on lines" bug
   - [ ] fix dev mode commands showing up in prod
   - [ ] send feedback (make clicking the toolbar button do send feedback?)
@@ -34,7 +33,7 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
     - https://github.com/petersalomonsen/wasm-git
   - publish from CI
     - https://code.visualstudio.com/api/working-with-extensions/continuous-integration#automated-publishing
-
+  - [ ] fix "Error: not enough input" (can't reproduce)
 - API
 
   - [ ] figure out how to set up next.js logging
