@@ -20,8 +20,8 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
   - [ ] send feedback (make clicking the toolbar button do send feedback?)
   - [ ] show warning when commenting on a line that does not have a valid email
   - [ ] warn the user if their personal git config email is not valid
-  - [ ] improve extension activation time (don't do any blocking network requests in `activate`!!!)
-  - [ ] fix dev mode commands showing up in prod
+  - [x] improve extension activation time (don't do any blocking network requests in `activate`!!!)
+  - [ ] fix dev mode commands showing up in prod (use setContext)
   - [ ] implement some mechanism to check the validity of session tokens in the extension and replace them as necessary (set up hasura query to get user details instead of using octokit in the login command)
   - [ ] set up an icon
   - [ ] private repo -> interest form
