@@ -31,9 +31,6 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
   - [ ] subscribe for updates
   - [ ] Use the reply `label` attribute to show "code author", "code committer", etc.
   - [ ] lowprio: what's up with that collapse button?
-  - set up "bundling"
-    - https://code.visualstudio.com/api/working-with-extensions/bundling-extension
-    - esbuild bundling docs don't work: https://github.com/microsoft/vscode/issues/136831
   - verify publisher
     - https://code.visualstudio.com/api/working-with-extensions/publishing-extension#verify-a-publisher
   - Use WASM libgit2 in place of the git binary.
