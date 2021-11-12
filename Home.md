@@ -4,24 +4,25 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 
 ## TODO
 
+- [ ] set up code sharing between next.js and vscode extension
+  - [ ] migrate next.js to yarn
+  - [ ] set up https://jsramblings.com/using-yarn-symlinks-to-share-code-between-apps/
 - [ ] migrate startsession to next.js (this one is highest priority since the current github request logic is custom and brittle, better to use octokit)
+  - [ ] create duplicate hasura action, now that it's gone from the remote schema
+  - [ ] switch vscode extension to the right one
+  - [ ] remove StartCuddlefishSession2 action
 - [ ] Invalid email detection
   - `<drshrey@Shreyass-MacBook-Pro.local>`
     - we can ignore anything ending in `.local`: https://en.wikipedia.org/wiki/.local
 
 - VSCode extension
 
+  - [ ] send feedback (make clicking the toolbar button do send feedback?)
   - [ ] show warning when commenting on a line that does not have a valid email
   - [ ] warn the user if their personal git config email is not valid
   - [ ] improve extension activation time (don't do any blocking network requests in `activate`!!!)
-  - [x] fix "no threads on lines" bug
   - [ ] fix dev mode commands showing up in prod
-  - [ ] send feedback (make clicking the toolbar button do send feedback?)
-  - [ ] implement some mechanism to check the validity of session tokens in the extension and replace them as necessary
-  - [x] how to set hasura endpoint via env var for development mode?
-  - [x] disallow commenting on empty lines
-  - [x] clean up README
-  - [x] speed up comment creation (seems like we are hitting github's auth endpoint every time?)
+  - [ ] implement some mechanism to check the validity of session tokens in the extension and replace them as necessary (set up hasura query to get user details instead of using octokit in the login command)
   - [ ] set up an icon
   - [ ] private repo -> interest form
   - [ ] open line in github
@@ -45,19 +46,15 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 
 - API
 
+  - [ ] figure out how to set up next.js logging
+    - https://stackoverflow.com/questions/62698092/how-to-log-all-routes-in-nextjs
   - [ ] Migrate away from rust api
     - [ ] migrate hasura_auth_webhook to next.js
     - [ ] migrate startthread to next.js
-  - [ ] figure out how to set up next.js logging
-    - https://stackoverflow.com/questions/62698092/how-to-log-all-routes-in-nextjs
   - [ ] log all sent email addresses/subjects
-  - [x] check that insert_comments_webhook is receiving requests from hasura with `API_SECRET`
-    - [x] all the env vars should be in place. just need to tell hasura to send that header
 
 - Hasura
 
-  - [x] Update description of the comments table, now that the TODO should be done there
-  - [x] pass API_SECRET to insert_comments_webhook
   - Hasura issues:
     - M1 support: https://github.com/hasura/graphql-engine/issues/6337
     - read-only hasura console: https://github.com/hasura/graphql-engine/issues/7728
@@ -67,7 +64,6 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 
 - Sending email
 
-  - [x] reinstate sendgrid dns settings
   - [ ] include code snippet syntax highlighting? (shiki? how is the line highlighting with hover accomplished here: https://fatihkalifa.com/typescript-twoslash)
   - [ ] markdown syntax highlighting? (see https://github.com/antfu/markdown-it-shiki)
   - [ ] lowprio: auto link @-links
@@ -76,7 +72,6 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 
   - [ ] lookup email address in hasura before github
 
-- [x] disallow empty comments in startthread
 - [ ] email notifications for new user signups
 - [ ] write an AddComment mutation, disallow empty comments
 - [ ] Comment reactions
