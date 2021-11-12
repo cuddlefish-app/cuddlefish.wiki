@@ -4,8 +4,16 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 
 ## TODO
 
+- [ ] migrate startsession to next.js (this one is highest priority since the current github request logic is custom and brittle, better to use octokit)
+- [ ] Invalid email detection
+  - `<drshrey@Shreyass-MacBook-Pro.local>`
+    - we can ignore anything ending in `.local`: https://en.wikipedia.org/wiki/.local
+
 - VSCode extension
 
+  - [ ] show warning when commenting on a line that does not have a valid email
+  - [ ] warn the user if their personal git config email is not valid
+  - [ ] improve extension activation time (don't do any blocking network requests in `activate`!!!)
   - [x] fix "no threads on lines" bug
   - [ ] fix dev mode commands showing up in prod
   - [ ] send feedback (make clicking the toolbar button do send feedback?)
@@ -34,10 +42,15 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
   - publish from CI
     - https://code.visualstudio.com/api/working-with-extensions/continuous-integration#automated-publishing
   - [ ] fix "Error: not enough input" (can't reproduce)
+
 - API
 
+  - [ ] Migrate away from rust api
+    - [ ] migrate hasura_auth_webhook to next.js
+    - [ ] migrate startthread to next.js
   - [ ] figure out how to set up next.js logging
     - https://stackoverflow.com/questions/62698092/how-to-log-all-routes-in-nextjs
+  - [ ] log all sent email addresses/subjects
   - [x] check that insert_comments_webhook is receiving requests from hasura with `API_SECRET`
     - [x] all the env vars should be in place. just need to tell hasura to send that header
 
@@ -66,9 +79,6 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 - [ ] email notifications for new user signups
 - [ ] write an AddComment mutation, disallow empty comments
 - [ ] Comment reactions
-- [ ] Migrate away from rust api
-  - [ ] migrate hasura_auth_webhook to next.js
-  - [ ] migrate startthread to next.js
 - [ ] set up log alerting
 - [ ] set up test suite (jest?)
   - [ ] test github functions
