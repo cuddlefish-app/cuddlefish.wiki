@@ -4,9 +4,8 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 
 ## TODO
 
-- [ ] set up code sharing between next.js and vscode extension
-  - [ ] migrate next.js to yarn
-  - [ ] set up https://jsramblings.com/using-yarn-symlinks-to-share-code-between-apps/
+- [ ] how to get github user for commit? when to use?
+- email override system?
 - [ ] migrate startsession to next.js (this one is highest priority since the current github request logic is custom and brittle, better to use octokit)
   - [ ] create duplicate hasura action, now that it's gone from the remote schema
   - [ ] switch vscode extension to the right one
@@ -14,6 +13,9 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 - [ ] Invalid email detection
   - `<drshrey@Shreyass-MacBook-Pro.local>`
     - we can ignore anything ending in `.local`: https://en.wikipedia.org/wiki/.local
+- [ ] set up code sharing between next.js and vscode extension
+  - [ ] migrate next.js to yarn
+  - [ ] set up https://jsramblings.com/using-yarn-symlinks-to-share-code-between-apps/
 
 - VSCode extension
 
