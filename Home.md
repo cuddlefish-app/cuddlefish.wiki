@@ -4,6 +4,7 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 
 ## TODO
 
+- [ ] set up sentry
 - [ ] how to get github user for commit? when to use?
 - email override system?
 - [ ] migrate startsession to next.js (this one is highest priority since the current github request logic is custom and brittle, better to use octokit)
@@ -12,7 +13,6 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
   - [ ] remove StartCuddlefishSession2 action
 - [ ] Invalid email detection
   - `<drshrey@Shreyass-MacBook-Pro.local>`
-    - we can ignore anything ending in `.local`: https://en.wikipedia.org/wiki/.local
 - [ ] set up code sharing between next.js and vscode extension
   - [ ] migrate next.js to yarn
   - [ ] set up https://jsramblings.com/using-yarn-symlinks-to-share-code-between-apps/
@@ -22,7 +22,6 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
   - [ ] send feedback (make clicking the toolbar button do send feedback?)
   - [ ] show warning when commenting on a line that does not have a valid email
   - [ ] warn the user if their personal git config email is not valid
-  - [x] improve extension activation time (don't do any blocking network requests in `activate`!!!)
   - [ ] fix dev mode commands showing up in prod (use setContext)
   - [ ] handle `git blame` timeouts, eg on `all-packages.nix`
   - [ ] implement some mechanism to check the validity of session tokens in the extension and replace them as necessary (set up hasura query to get user details instead of using octokit in the login command)
@@ -70,14 +69,14 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 
 - Receive email
 
-  - [ ] lookup email address in hasura before github
+  - [x] lookup email address in hasura before github
 
 - [ ] email notifications for new user signups
 - [ ] write an AddComment mutation, disallow empty comments
 - [ ] Comment reactions
 - [ ] set up log alerting
-- [ ] set up test suite (jest?)
-  - [ ] test github functions
+- [x] set up test suite (jest?)
+  - [x] test github functions
 
 ## Dev port mapping
 
