@@ -56,6 +56,7 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 
   - Hasura issues:
     - M1 support: https://github.com/hasura/graphql-engine/issues/6337
+    - hasura console doesn't work on M1: https://github.com/hasura/graphql-engine/issues/7820
     - read-only hasura console: https://github.com/hasura/graphql-engine/issues/7728
     - postgres 14 support: https://github.com/hasura/graphql-engine/issues/7676
     - hasura console over SSH doesn't work (https://github.com/hasura/graphql-engine/issues/4926 and https://github.com/hasura/graphql-engine/discussions/7789)
