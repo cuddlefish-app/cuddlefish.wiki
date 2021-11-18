@@ -5,17 +5,14 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 ## TODO
 
 - [ ] set up sentry
-- [ ] how to get github user for commit? when to use?
+- [x] how to get github user for commit? when to use?
 - email override system?
 - [ ] migrate startsession to next.js (this one is highest priority since the current github request logic is custom and brittle, better to use octokit)
   - [ ] create duplicate hasura action, now that it's gone from the remote schema
   - [ ] switch vscode extension to the right one
   - [ ] remove StartCuddlefishSession2 action
-- [ ] Invalid email detection
+- [x] Invalid email detection
   - `<drshrey@Shreyass-MacBook-Pro.local>`
-- [ ] set up code sharing between next.js and vscode extension
-  - [ ] migrate next.js to yarn
-  - [ ] set up https://jsramblings.com/using-yarn-symlinks-to-share-code-between-apps/
 
 - VSCode extension
 
@@ -45,8 +42,6 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 
 - API
 
-  - [ ] figure out how to set up next.js logging
-    - https://stackoverflow.com/questions/62698092/how-to-log-all-routes-in-nextjs
   - [ ] Migrate away from rust api
     - [ ] migrate hasura_auth_webhook to next.js
     - [ ] migrate startthread to next.js
@@ -70,7 +65,7 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 
 - Receive email
 
-  - [x] lookup email address in hasura before github
+  - [ ] check requester ip
 
 - [ ] email notifications for new user signups
 - [ ] write an AddComment mutation, disallow empty comments
