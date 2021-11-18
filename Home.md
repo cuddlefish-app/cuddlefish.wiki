@@ -5,14 +5,11 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 ## TODO
 
 - [ ] set up sentry
-- [x] how to get github user for commit? when to use?
 - email override system?
 - [ ] migrate startsession to next.js (this one is highest priority since the current github request logic is custom and brittle, better to use octokit)
   - [ ] create duplicate hasura action, now that it's gone from the remote schema
   - [ ] switch vscode extension to the right one
   - [ ] remove StartCuddlefishSession2 action
-- [x] Invalid email detection
-  - `<drshrey@Shreyass-MacBook-Pro.local>`
 
 - VSCode extension
 
@@ -71,8 +68,6 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 - [ ] write an AddComment mutation, disallow empty comments
 - [ ] Comment reactions
 - [ ] set up log alerting
-- [x] set up test suite (jest?)
-  - [x] test github functions
 
 ## Dev port mapping
 
