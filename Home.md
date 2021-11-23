@@ -67,7 +67,11 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 - [ ] email notifications for new user signups
 - [ ] write an AddComment mutation, disallow empty comments
 - [ ] Comment reactions
-- [ ] set up log alerting
+
+## Issues
+
+- Shiki
+  - grammar typo: https://github.com/shikijs/shiki/pull/261
 
 ## Dev port mapping
 
