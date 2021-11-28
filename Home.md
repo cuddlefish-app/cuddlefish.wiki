@@ -81,6 +81,8 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 
 - Shiki
   - grammar typo: https://github.com/shikijs/shiki/pull/261
+- Render
+  - https://community.render.com/t/out-of-memory-failure-but-metrics-page-doesnt-agree/2797
 
 ## Dev port mapping
 
