@@ -68,6 +68,15 @@ As much as possible we try to 1-index line number in the backend and hasura. VSC
 - [ ] write an AddComment mutation, disallow empty comments
 - [ ] Comment reactions
 
+- Email reply parsers
+  - [talon](https://github.com/mailgun/talon) (python) developed by malign. uses SVMs for classification of text
+  - [email_reply_trimmer](https://github.com/discourse/email_reply_trimmer) (ruby) the package that discourse develops and uses
+  - https://github.com/mko/emailreplyparser (node.js) port of github's email_reply_parser. also fork of another port
+  - https://github.com/andreascreten/email_reply_parser.js (node.js) port of github's parser.
+  - https://github.com/zapier/email-reply-parser (python) port of github's parser developed by zapier
+  - https://github.com/t2bot/node-email-reply-parser (node.js) port of php port of github's ruby parser. appears to be the most starred and best supported library on node.js.
+  - https://github.com/crisp-dev/email-reply-parser (node.js) library developed by Crisp
+
 ## Issues
 
 - Shiki
